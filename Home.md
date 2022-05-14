@@ -8,4 +8,9 @@ Chirp-8 is another emulator/interpreter for the Chip-8 virtual machine written i
 
 At this moment, it only emulates the instructions of the original language specification (i.e it does not emulate extensions).
 
-This project is only intended as a learning experience for me in writing emulators, as well as a Hobby.
+This project is only intended as a learning experience for me in implementing system emulators, as well as a free time Hobby.
+
+## Main features
+* Real-time cpu speed tweaking: you can increase or decrease the cpu speed while executing the emulator pressing PageUp/PageDown buttons.
+* Palette color selection: you can change the background and foreground colours. It is not something really impressive but it is not a bad feature to have!
+* Emulation status view ("debugger"): you can see the cpu V registers, cpu frequency, program counter, Index register and executing opcode values. The memory dump in realtime is slow and needs improvement.
